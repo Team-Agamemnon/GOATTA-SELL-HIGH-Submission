@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/d310ac92-9b3b-4436-8a4d-a128eccfe398
 
 먼저 건너갈 동료를 박치기로 밀어주세요. 박치기로 동료를 높게 또는 멀리 보내줄 수 있습니다
 
-![설산의 폭포 위 다리에서 몽실이 돌진 박치기로 토키를 보내고 두 산양이 건너는 장면](.github/readme/coop-headbutt.gif)
+![설산에서 몽실이 돌진 박치기로 토키를 끊어진 다리 너머로 보낸 뒤 점프 버프로 따라 건너는 장면](.github/readme/coop-headbutt.gif)
 
 ### 원정 정산
 
