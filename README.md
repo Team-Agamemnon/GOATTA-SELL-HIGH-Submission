@@ -18,7 +18,7 @@
 
 https://github.com/user-attachments/assets/d310ac92-9b3b-4436-8a4d-a128eccfe398
 
-[트레일러 재생 페이지](https://github.com/Team-Agamemnon/GOATTA-SELL-HIGH-Submission/issues/1) · [1440p 원본 다운로드](https://github.com/Team-Agamemnon/GOATTA-SELL-HIGH-Submission/releases/download/exhibition/GOATTA-SELL-HIGH_Trailer_KO_Cinematic_1440p.mp4)
+[트레일러 바로 재생](https://github.com/user-attachments/assets/d310ac92-9b3b-4436-8a4d-a128eccfe398) · [1440p 원본 다운로드](https://github.com/Team-Agamemnon/GOATTA-SELL-HIGH-Submission/releases/download/exhibition/GOATTA-SELL-HIGH_Trailer_KO_Cinematic_1440p.mp4)
 
 ## 게임 소개
 
