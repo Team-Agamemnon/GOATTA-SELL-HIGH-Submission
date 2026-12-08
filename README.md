@@ -14,13 +14,21 @@
 |---|---|---|
 | 협동 · 어드벤처 · 전략 | 1~4명 | Windows |
 
+## 게임 트레일러
+
+https://github.com/user-attachments/assets/d310ac92-9b3b-4436-8a4d-a128eccfe398
+
+[트레일러 재생 페이지](https://github.com/Team-Agamemnon/GOATTA-SELL-HIGH-Submission/issues/1) · [1440p 원본 다운로드](https://github.com/Team-Agamemnon/GOATTA-SELL-HIGH-Submission/releases/download/exhibition/GOATTA-SELL-HIGH_Trailer_KO_Cinematic_1440p.mp4)
+
 ## 게임 소개
 
-### 설산으로 떠나는 원정
+### 부자가 되기 위한 여정
 
-이번에 물건을 판매할 곳은 이 설산위 산장이야.
+설산, 해안, 돌숲을 지나 정상 상점에 물건을 팔러 떠나세요.
 
-![설산 기슭에서 정상을 올려다보는 산양 보부상 네 마리](.github/readme/snow-mountain-departure.jpg)
+> 이번에 물건을 판매할 곳은 이 설산위 산장이야.
+
+![설산과 해안, 돌숲을 차례로 둘러보는 장면](.github/readme/map-journey.gif)
 
 ### 한 개만 더 담을까?
 
@@ -34,23 +42,27 @@
 
 ![설산에서 몽실이 바위를 박차고 높은 턱에 올라서는 장면](.github/readme/wall-jump.gif)
 
-### 친구를 보내고, 함께 도약하세요
+### 친구를 보내고, 함께 도약하세요!
 
 먼저 건너갈 동료를 박치기로 밀어주세요. 동료를 멀리 보내는 데 성공하면 도와준 산양도 잠시 더 멀리 뛸 수 있습니다.
 
 ![설산에서 몽실이 박치기로 토키를 띄운 뒤 뒤따라 뛰는 장면](.github/readme/coop-headbutt.gif)
-
-## 게임 흐름 구조도
-
-시작 상점에서 짐을 꾸리고, 산길을 넘어 정상 상점에서 판매합니다. 정산을 마치면 모은 팀 자금으로 다음 원정을 준비합니다.
-
-![구매와 적재에서 이동과 협동, 정상 판매, 원정 정산을 거쳐 다음 원정 준비로 이어지는 게임 흐름](.github/readme/expedition-flow.png)
 
 ### 원정 정산
 
 원정을 마치면 팀원별 판매 내역과 팀 자금을 확인할 수 있습니다. 원정을 이어가며 팀 자금 **100만 원**을 모으세요.
 
 ![판매 내역과 팀 자금을 확인하는 원정 정산 화면](.github/readme/settlement-demo.jpg)
+
+---
+
+## 게임 흐름도
+
+시작 상점에서 짐을 꾸리고, 산길을 넘어 정상 상점에서 판매합니다. 정산을 마치면 모은 팀 자금으로 다음 원정을 준비합니다.
+
+![구매와 적재에서 이동과 협동, 정상 판매, 원정 정산을 거쳐 다음 원정 준비로 이어지는 게임 흐름](.github/readme/expedition-flow.png)
+
+---
 
 ## 플레이 방법
 
@@ -89,7 +101,7 @@
 
 ---
 
-### 기본 조작법
+## 기본 조작법
 
 | 행동 | 입력 | 설명 |
 |---|---|---|
@@ -103,6 +115,8 @@
 
 배낭을 연 뒤 상품을 **마우스로 드래그해 배치**할 수 있습니다.
 
+---
+
 ## 기술 스택
 
 | 구분 | 사용 기술 및 도구 |
@@ -110,6 +124,8 @@
 | **엔진 / 언어** | Unity `6000.3.23f1`, C# |
 | **네트워크** | FishNet Pro, Steamworks.NET |
 | **협업 및 버전관리** | Git, GitHub, Google Drive, Notion |
+
+---
 
 ## 팀원 소개
 
