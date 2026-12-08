@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/d310ac92-9b3b-4436-8a4d-a128eccfe398
 
 시작 상점에서 상품의 크기와 무게, 판매가를 비교하고 배낭에 나눠 담으세요. 많이 실을수록 더 벌 수 있지만, 무거운 짐은 이동과 점프에도 영향을 줍니다.
 
-![시작 상점에서 상품을 고르고 배낭에 담는 화면](.github/readme/packing-demo.jpg)
+![시작 상점에서 상품을 구매한 뒤 커서로 옮겨 가방 칸에 넣는 실제 플레이](.github/readme/packing-demo.gif)
 
 ### 산양답게, 벽을 박차고
 
