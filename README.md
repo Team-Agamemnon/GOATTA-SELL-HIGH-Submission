@@ -26,8 +26,6 @@ https://github.com/user-attachments/assets/d310ac92-9b3b-4436-8a4d-a128eccfe398
 
 설산, 해안, 돌숲을 지나 정상 상점에 물건을 팔러 떠나세요.
 
-> 이번에 물건을 판매할 곳은 이 설산위 산장이야.
-
 ![설산과 해안, 돌숲을 차례로 둘러보는 장면](.github/readme/map-journey.gif)
 
 ### 한 개만 더 담을까?
@@ -44,9 +42,9 @@ https://github.com/user-attachments/assets/d310ac92-9b3b-4436-8a4d-a128eccfe398
 
 ### 친구를 보내고, 함께 도약하세요!
 
-먼저 건너갈 동료를 박치기로 밀어주세요. 동료를 멀리 보내는 데 성공하면 도와준 산양도 잠시 더 멀리 뛸 수 있습니다.
+먼저 건너갈 동료를 박치기로 밀어주세요. 박치기로 동료를 높게 또는 멀리 보내줄 수 있습니다
 
-![설산에서 몽실이 박치기로 토키를 띄운 뒤 뒤따라 뛰는 장면](.github/readme/coop-headbutt.gif)
+![설산의 폭포 위 다리에서 몽실이 돌진 박치기로 토키를 보내고 두 산양이 건너는 장면](.github/readme/coop-headbutt.gif)
 
 ### 원정 정산
 
