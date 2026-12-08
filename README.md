@@ -108,7 +108,7 @@
 | 구분 | 사용 기술 및 도구 |
 |---|---|
 | **엔진 / 언어** | Unity `6000.3.23f1`, C# |
-| **네트워크** | FishNet Pro |
+| **네트워크** | FishNet Pro, Steamworks.NET |
 | **협업 및 버전관리** | Git, GitHub, Google Drive, Notion |
 
 ## 팀원 소개
