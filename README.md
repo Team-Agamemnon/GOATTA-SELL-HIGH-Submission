@@ -131,6 +131,8 @@ https://github.com/user-attachments/assets/d310ac92-9b3b-4436-8a4d-a128eccfe398
 
 | 팀원 | 담당 |
 |---|---|
-| **백승현 · 팀장** | 레벨·맵 제작, UI/UX 디자인, 모델링 |
-| **김관욱** | 세계관·시나리오, 퀘스트·서브 콘텐츠, 스토리보드·컷신 |
-| **최혁도** | 게임플레이 시스템 기획·구현, 이동·협동, 생명·회생·관전 |
+| **[백승현 · 팀장](https://github.com/SeungHyeonBaek)** | 레벨·맵 제작, UI/UX 디자인, 모델링 |
+| **[김관욱](https://github.com/Gwanwook02)** | 세계관·시나리오, 퀘스트·서브 콘텐츠, 스토리보드·컷신 |
+| **[최혁도](https://github.com/Cuyacuya)** | 게임플레이 시스템 기획·구현, 이동·협동, 생명·회생·관전 |
+
+[효과음 출처](CREDITS.md)
