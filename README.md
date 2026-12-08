@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/d310ac92-9b3b-4436-8a4d-a128eccfe398
 
 ![설산에서 몽실이 돌진 박치기로 토키를 끊어진 다리 너머로 보낸 뒤 점프 버프로 따라 건너는 장면](.github/readme/coop-headbutt.gif)
 
-### 원정 정산
+### 부자가 되는 첫걸음, 정산
 
 원정을 마치면 팀원별 판매 내역과 팀 자금을 확인할 수 있습니다. 원정을 이어가며 팀 자금 **100만 원**을 모으세요.
 
