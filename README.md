@@ -16,7 +16,7 @@
 
 ## 게임 트레일러
 
-https://github.com/user-attachments/assets/5ae49fc4-05d0-4f75-b46a-709af05f21ed
+[https://github.com/user-attachments/assets/5ae49fc4-05d0-4f75-b46a-709af05f21ed](https://github.com/user-attachments/assets/6a4b9c48-685b-42b2-8a47-bd5ecfba56aa)
 
 ## 게임 소개
 
