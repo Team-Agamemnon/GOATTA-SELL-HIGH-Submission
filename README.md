@@ -16,7 +16,7 @@
 
 ## 게임 트레일러
 
-**[한국어 시네마틱 트레일러 다운로드 (1440p MP4)](https://github.com/Team-Agamemnon/GOATTA-SELL-HIGH-Submission/releases/download/exhibition/GOATTA-SELL-HIGH_Trailer_KO_Cinematic_1440p.mp4)**
+https://github.com/user-attachments/assets/5ae49fc4-05d0-4f75-b46a-709af05f21ed
 
 ## 게임 소개
 
