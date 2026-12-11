@@ -52,10 +52,6 @@
 
 ![정상 상점에서 상품 8종을 판매하고 완주 시간 00:37:43을 확인하는 장면](.github/readme/summit-sale-37m43s-8items.gif)
 
-상품 8종을 판매해 29,570원이 팀 자금에 더해집니다. 완주 시간은 촬영용 세션에서 00:37:43으로 설정했습니다.
-
-[정상 판매·정산 MP4 다운로드](https://raw.githubusercontent.com/Team-Agamemnon/GOATTA-SELL-HIGH-Submission/main/.github/readme/summit-sale-37m43s-8items.mp4)
-
 ---
 
 ## 게임 흐름도
